@@ -184,7 +184,7 @@ export function useSessions() {
         setBackupMessage(
           err instanceof Error
             ? err.message
-            : 'الملف غير صالح أو لا يتوافق مع نسخة ناوي فوكاس.',
+            : 'الملف غير صالح أو لا يتوافق مع نسخة ناوي تركيز.',
         )
         return
       }

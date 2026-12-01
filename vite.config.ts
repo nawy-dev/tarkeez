@@ -31,8 +31,8 @@ export default defineConfig({
         'icons/icon-mono-512.png',
       ],
       manifest: {
-        name: 'ناوي فوكاس',
-        short_name: 'فوكاس',
+        name: 'ناوي تركيز',
+        short_name: 'تركيز',
         description:
           'مؤقت تركيز بسيط ومحلي أولاً ضمن منظومة ناوي للإنتاجية.',
         theme_color: '#121212',

@@ -79,7 +79,7 @@ export function formatSessionShareText(session: {
   const intention = session.intention.trim() || '(بلا نية)'
   const when = new Date(session.startedAt).toLocaleString('ar')
   return [
-    `ناوي فوكاس · ${kind}`,
+    `ناوي تركيز · ${kind}`,
     `النية: ${intention}`,
     `الوقت: ${mins} د (مخطط ${planned} د)`,
     `الحالة: ${session.status}`,
