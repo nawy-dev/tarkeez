@@ -181,7 +181,7 @@ export function useTimer() {
   }, [])
 
   useEffect(() => {
-    const base = 'ناوي فوكاس'
+    const base = 'ناوي تركيز'
     if (state.phase === 'running' || state.phase === 'paused') {
       document.title = `${formatTime(state.remainingSeconds)} · ${base}`
     } else if (state.phase === 'finished') {

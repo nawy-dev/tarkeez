@@ -72,14 +72,14 @@ export default function App() {
     if (appMode !== 'stopwatch') return
     const minutes = Math.floor(stopwatchTitleSeconds / 60)
     const seconds = stopwatchTitleSeconds % 60
-    document.title = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')} · ساعة الإيقاف · ناوي فوكاس`
+    document.title = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')} · ساعة الإيقاف · ناوي تركيز`
   }, [appMode, stopwatch.phase, stopwatchTitleSeconds])
 
   // Restore the title when leaving stopwatch mode, not on every second.
   useEffect(() => {
     if (appMode !== 'stopwatch') return
     return () => {
-      document.title = 'ناوي فوكاس'
+      document.title = 'ناوي تركيز'
     }
   }, [appMode])
 
@@ -474,7 +474,7 @@ export default function App() {
               className="h-7 w-7 shrink-0 rounded-[7px] shadow-[0_0_16px_rgba(61,123,255,0.35)]"
               aria-hidden
             />
-            <span className="truncate">ناوي فوكاس</span>
+            <span className="truncate">ناوي تركيز</span>
           </h1>
 
           <div className="flex shrink-0 items-center gap-1" ref={settingsRef}>

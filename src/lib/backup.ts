@@ -31,7 +31,7 @@ export function parseBackup(raw: unknown): FocusSession[] {
   }
   const obj = raw as Record<string, unknown>
   if (obj.format !== BACKUP_FORMAT) {
-    throw new Error('هذا ليس ملف نسخ احتياطي لناوي فوكاس')
+    throw new Error('هذا ليس ملف نسخ احتياطي لناوي تركيز')
   }
   if (obj.version !== BACKUP_VERSION) {
     throw new Error('إصدار النسخة الاحتياطية غير مدعوم')
