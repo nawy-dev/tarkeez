@@ -471,7 +471,7 @@ export default function App() {
               alt=""
               width={28}
               height={28}
-              className="h-7 w-7 shrink-0 rounded-[7px] shadow-[0_0_16px_rgba(61,123,255,0.35)]"
+              className="h-7 w-7 shrink-0 rounded-[7px] shadow-[0_0_16px_rgba(0,0,0,0.35)]"
               aria-hidden
             />
             <span className="truncate">ناوي تركيز</span>
